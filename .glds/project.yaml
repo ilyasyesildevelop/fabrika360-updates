@@ -1,0 +1,21 @@
+standard: "GLDS-1"
+project:
+  name: "Project Name"
+  type: "auto"
+  description: ""
+version:
+  source: "VERSION"
+  scheme: "yy.mm.minor.patch"
+  sync_manifests: false
+  manifests: []
+metadata:
+  use_central_developer_profile: true
+  about_section: true
+license:
+  identifier: "proprietary"
+  copyright_year: "auto"
+quality:
+  require_tests_for_features: true
+  run_tests_before_release: true
+backup:
+  before_major_changes: true
