@@ -1,3 +1,7 @@
+# 26.04.10.0 - 2026-12-16
+
+- feat: Desktop 26.12.18 portable surumu yayinlandi
+
 # 26.04.9.0 - 2026-12-16
 
 - feat: El Emeği 360 guvenlik surumu yayinlandi (26.12.1)
