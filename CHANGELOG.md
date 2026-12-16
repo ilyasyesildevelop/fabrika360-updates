@@ -1,3 +1,7 @@
+# 26.04.9.0 - 2026-12-16
+
+- feat: El Emeği 360 guvenlik surumu yayinlandi (26.12.1)
+
 # 26.04.8.0 - 2026-12-16
 
 - feat: Performans360 guvenlik surumu yayinlandi (26.04.4.2)
