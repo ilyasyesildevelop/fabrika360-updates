@@ -1,3 +1,7 @@
+# 26.04.11.0 - 2026-12-16
+
+- feat: Vardiya360 K-01 auth surumu yayinlandi (26.04.4.3)
+
 # 26.04.10.0 - 2026-12-16
 
 - feat: Desktop 26.12.18 portable surumu yayinlandi
