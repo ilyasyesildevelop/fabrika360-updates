@@ -1,3 +1,7 @@
+# 26.04.15.0 - 2026-12-17
+
+- feat: Vardiya360 v26.04.7.4 yayinlandi
+
 # 26.04.14.0 - 2026-12-17
 
 - feat: Vardiya360 v26.04.7.3 yayinlandi
