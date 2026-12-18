@@ -1,0 +1,11 @@
+﻿{
+    "version":  "26.12.20",
+    "notes":  "Updater kanali uygulamaya ozel sabit adrese tasindi; parola degistirme ve tablo duzenlemeleri.",
+    "pub_date":  "2026-12-18T20:28:25Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdW9pTElCd3Y3Q3dVaWNYam51dkVPS2RPRkwwMFpwQXVXUXc4S0JuZlBGU0tkOGUzbnB4VC8wbU1VYWtwNklnaW5xRFF4cktJL3Y0UHRrdlR4WWw5c0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NjkxCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjAKSFBQeWJBTUd1TkwyMWhwQW81bDg2L0NYazY1c204bWwyYzNJeVFpU2diTXlYb2daUVBJWHFkelE2eXZNcUZsSFRMdWkwaGhkNWlvUHlHMFRUblh6QVE9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.20/Fabrika360Desktop_26.12.20_x64-setup.exe"
+                                         }
+                  }
+}
