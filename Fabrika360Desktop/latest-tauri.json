@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "26.12.21",
-    "notes":  "Ayarlar: Uygulama bilgileri IT Manager ile sinirlandi; parola degistirme ve tablo duzenlemeleri.",
-    "pub_date":  "2026-12-19T09:37:58Z",
+    "version":  "26.12.22",
+    "notes":  "Tauri kabugunda PWA onbellegi temizlenir; eski arayuz artik servis edilmez.",
+    "pub_date":  "2026-12-19T11:31:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdXYyYTN1VVVBc2dGR24yeTYvb0RFNHZVVzJ2bm0wT0pML0NWVnI5WUNYVTVoRkEwZVQrOTlvSGVMTGJQRE9LNzRscWt3MmpWNlp6ZDFSNkozUXYyOHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczMDY4CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjEKU3loM0hlcnVsa1VsU01JcjFDeUdBT1VxQXpzU1o3ZFdPdTVSUjFRUEZUb09SUzB2UlkvNDhmMjNwZU1MRmo1dWpFc0hqZ1F6bzBMSU0yVUNlQnJnQ2c9PQo=",
-                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.21/Fabrika360Desktop_26.12.21_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdWxENWVlY3R0Y09aL0FEQkdoVVhtSGs0WWhKbGw4Q2JYbVAwNVdRb2VoVEZxZXhRK2xFamZtdUNaZkZ1QTVmQm1GaFE3QVRmMitrQkJnbjhkakJmcWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc5ODYwCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjIKYmp3TTI3K25ZVnhoSWo4bXo1emlwK0NQVkFLSzFnZEZxdVhOcmxHVHNIbElRUFY1RGR1TzJtQllsRlE4YmtnNXViN1JyVDQwRFVtL3oyZjBKVmdGQ0E9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.22/Fabrika360Desktop_26.12.22_x64-setup.exe"
                                          }
                   }
 }
