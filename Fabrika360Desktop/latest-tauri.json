@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "26.12.20",
-    "notes":  "Updater kanali uygulamaya ozel sabit adrese tasindi; parola degistirme ve tablo duzenlemeleri.",
-    "pub_date":  "2026-12-18T20:28:25Z",
+    "version":  "26.12.21",
+    "notes":  "Ayarlar: Uygulama bilgileri IT Manager ile sinirlandi; parola degistirme ve tablo duzenlemeleri.",
+    "pub_date":  "2026-12-19T09:37:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdW9pTElCd3Y3Q3dVaWNYam51dkVPS2RPRkwwMFpwQXVXUXc4S0JuZlBGU0tkOGUzbnB4VC8wbU1VYWtwNklnaW5xRFF4cktJL3Y0UHRrdlR4WWw5c0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI1NjkxCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjAKSFBQeWJBTUd1TkwyMWhwQW81bDg2L0NYazY1c204bWwyYzNJeVFpU2diTXlYb2daUVBJWHFkelE2eXZNcUZsSFRMdWkwaGhkNWlvUHlHMFRUblh6QVE9PQo=",
-                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.20/Fabrika360Desktop_26.12.20_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdXYyYTN1VVVBc2dGR24yeTYvb0RFNHZVVzJ2bm0wT0pML0NWVnI5WUNYVTVoRkEwZVQrOTlvSGVMTGJQRE9LNzRscWt3MmpWNlp6ZDFSNkozUXYyOHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczMDY4CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjEKU3loM0hlcnVsa1VsU01JcjFDeUdBT1VxQXpzU1o3ZFdPdTVSUjFRUEZUb09SUzB2UlkvNDhmMjNwZU1MRmo1dWpFc0hqZ1F6bzBMSU0yVUNlQnJnQ2c9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.21/Fabrika360Desktop_26.12.21_x64-setup.exe"
                                          }
                   }
 }
