@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "26.12.22",
-    "notes":  "Tauri kabugunda PWA onbellegi temizlenir; eski arayuz artik servis edilmez.",
-    "pub_date":  "2026-12-19T11:31:17Z",
+    "version":  "26.12.23",
+    "notes":  "Ayarlar ekrani responsive kart izgarasina gecirildi; parola formu kompaktlasti.",
+    "pub_date":  "2026-12-19T12:19:41Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdWxENWVlY3R0Y09aL0FEQkdoVVhtSGs0WWhKbGw4Q2JYbVAwNVdRb2VoVEZxZXhRK2xFamZtdUNaZkZ1QTVmQm1GaFE3QVRmMitrQkJnbjhkakJmcWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc5ODYwCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjIKYmp3TTI3K25ZVnhoSWo4bXo1emlwK0NQVkFLSzFnZEZxdVhOcmxHVHNIbElRUFY1RGR1TzJtQllsRlE4YmtnNXViN1JyVDQwRFVtL3oyZjBKVmdGQ0E9PQo=",
-                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.22/Fabrika360Desktop_26.12.22_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdXUzSjhmVGEra1V0WWhRcUdqbGFFMjFJbGRwa2JBRGFjZnBQR3lqeGpzTWxlNkdtcy8zelhnaFpKbG1TVmhPOC82Sm4zQ0NMV2lCNW8wTW4wQVlYTXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyNzcwCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjMKTWpMTnVYeWhJOXZEbDArQlpOdlRZczJiK2dkQmdMSGJKVEtqQ0xWd2dDYVBnMCtiQlJKMWIySjNYRTFIOTBlNEpoazlrQWprN3MreWNNUmVGMjZBQ0E9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.23/Fabrika360Desktop_26.12.23_x64-setup.exe"
                                          }
                   }
 }
