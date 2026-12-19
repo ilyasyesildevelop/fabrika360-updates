@@ -1,11 +1,11 @@
 {
-    "version":  "26.12.23",
-    "notes":  "Ayarlar ekrani responsive kart izgarasina gecirildi; parola formu kompaktlasti.",
-    "pub_date":  "2026-12-19T12:19:41Z",
+    "version":  "26.12.24",
+    "notes":  "WebView2 onbellegi uygulama acilmadan temizlenir; logo hash\u0027li adresten yuklenir.",
+    "pub_date":  "2026-12-19T13:50:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdXUzSjhmVGEra1V0WWhRcUdqbGFFMjFJbGRwa2JBRGFjZnBQR3lqeGpzTWxlNkdtcy8zelhnaFpKbG1TVmhPOC82Sm4zQ0NMV2lCNW8wTW4wQVlYTXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyNzcwCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjMKTWpMTnVYeWhJOXZEbDArQlpOdlRZczJiK2dkQmdMSGJKVEtqQ0xWd2dDYVBnMCtiQlJKMWIySjNYRTFIOTBlNEpoazlrQWprN3MreWNNUmVGMjZBQ0E9PQo=",
-                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.23/Fabrika360Desktop_26.12.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdW02UHpSQjltcnMyOTdiT3VRVlRuQjdZZktpV3ZDNkJTYVFQc3BqZEhOSldIemNkR3h2Q3ZSV1pGajU1bFF0ZDgwdFp5dCt5M1FwSEhROWJjVVNkendnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg4MTk1CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjQKcm1sdU5FK3gyK2tLZWJ2NWU1aFVhWXlXRmxHYUUzZEtlK0JpbzN4MEZSWGlEUGtDYVg1eXJkbGpJeTFpTFZPYk5jaTZpQVpWaWx4N1ZFMEhEZHJ5REE9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.24/Fabrika360Desktop_26.12.24_x64-setup.exe"
                                          }
                   }
 }
