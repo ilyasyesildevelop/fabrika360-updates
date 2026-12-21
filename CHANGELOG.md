@@ -1,3 +1,11 @@
+# 26.04.17.1 - 2026-12-19
+
+- fix: Desktop kanal dosyasindaki UTF-8 BOM kaldirildi
+
+# 26.04.17.0 - 2026-12-18
+
+- feat: Performans360 v26.04.8.1 yayinlandi (uygulama ici guncelleme indirmesi)
+
 # 26.04.16.0 - 2026-12-18
 
 - feat: Performans360 v26.04.7.1 yayinlandi
