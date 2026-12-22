@@ -1,6 +1,11 @@
 {
-  "version": "26.12.18",
-  "downloadUrl": "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.18/Fabrika360-Portable-26.12.18.exe",
-  "fileName": "Fabrika360-Portable-26.12.18.exe",
-  "notes": "Tauri 2 Windows kabugu, yeni ikon, El Emegi ve Dashboard PDF raporlari."
+    "version":  "26.12.25",
+    "notes":  "Uygulama guncellemesi Hakkinda ekranina tasindi; misafir oturumu da guncelleyebilir.",
+    "pub_date":  "2026-12-21T14:41:48Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdWpaL3FLTEFMQ29CMUtNdU9BS2M4U2gvYnpsV0pjcGpzL3I2NFd4ekhJMjVLeUZhc0ZtMFlSVGFQRSs1YVE2bVAvemlacEtOaSsrQWgwdTYvNU5JM0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY0MDc0CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjUKRDNwZTVlNXo2MGF5UXplY3NCckZnZC95dzZySU5GaDEwekV3MDYxTGpCQmRFdDg5Tk9iYXJZaDI3ak9EcWlUSnFueWFiV0hGSmw3U05ram9aK3lUREE9PQo=",
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.25/Fabrika360Desktop_26.12.25_x64-setup.exe"
+                                         }
+                  }
 }
