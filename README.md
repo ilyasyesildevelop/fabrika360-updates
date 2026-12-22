@@ -4,11 +4,11 @@ Mobil uygulamalar (Vardiya, Performans, Üretim) `version.json` dosyasındaki **
 
 ## Dizim
 
-| Uygulama     | Dosya                         | Mobil `UPDATE_INFO_URL` (Fabrika360Suite) |
-|-------------|-------------------------------|--------------------------------------------|
-| Vardiya 360 | `vardiya360/version.json`     | `.../repos/ilyasyesildevelop/fabrika360-updates/contents/vardiya360/version.json?ref=master` |
-| Performans  | `performans360/version.json`  | `.../contents/performans360/version.json?ref=master` |
-| Üretim      | `uretim360/version.json`      | `.../contents/uretim360/version.json?ref=master` |
+| Uygulama       | Dosya                         | Mobil `UPDATE_INFO_URL` (Fabrika360Suite) |
+|----------------|-------------------------------|--------------------------------------------|
+| Vardiya 360    | `vardiya360/version.json`     | `.../repos/ilyasyesildevelop/fabrika360-updates/contents/vardiya360/version.json?ref=master` |
+| Performans 360 | `performans360/version.json`  | `.../contents/performans360/version.json?ref=master` |
+| Üretim 360     | `uretim360/version.json`      | `.../contents/uretim360/version.json?ref=master` |
 
 ## `version.json` şeması
 
