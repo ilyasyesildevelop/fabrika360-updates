@@ -1,11 +1,11 @@
 {
     "version":  "26.12.26",
-    "notes":  "Kısılmış açık tema ve renkli menü ikonları (web ile aynı)",
+    "notes":  "KÄ±sÄ±lmÄ±ÅŸ aÃ§Ä±k tema ve renkli menÃ¼ ikonlarÄ± (web ile aynÄ±)",
     "pub_date":  "2026-12-26T06:34:50Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdW9MNHVHRGMzUTNuNmVOVGJlZmZ1RjJGMXBBZlIvTjJ3ektmLzM0clkxVkhLQjNWaFlFTE5RNmNmNlVXVldrRFF5NGdFRHM3OThMc2xzWHpFektvTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY2ODY0CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjYKcnhHcDBRZ2luYk1KenE1Z1FvSnJCYnladGVRUG5teW9maUhZdllwTi9jOCtJUE52dWM5OGdxV1c2Qzg5L1ZiTHVOaktBcUkveTdhampMUmNxYVNhRFE9PQo=",
-                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.26/Fabrika 360 Desktop_26.12.26_x64-setup.exe"
+                                             "url":  "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.26/Fabrika.360.Desktop_26.12.26_x64-setup.exe"
                                          }
                   }
 }
