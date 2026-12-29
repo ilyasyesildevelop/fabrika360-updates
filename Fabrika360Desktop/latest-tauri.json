@@ -1,11 +1,11 @@
 {
-  "version": "26.12.27",
-  "notes": "Excel ve PDF dışa aktarım bildirimleri, kayıt klasörü seçimi ve dashboard aktarımları.",
-  "pub_date": "2026-12-28T06:34:54Z",
+  "version": "26.12.28",
+  "notes": "Giriş ekranı sürüm etiketi Tauri sürümüyle eşitlendi.",
+  "pub_date": "2026-12-29T13:18:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdWpQZlNpNFpNNHhES2JucFNFN2FzeFlXbDJuM1R0VlFhUU9YbHRLRDJNTVZPU2N3U002S1lsM2VRODg0WDh0MUlIQkNkQWVjVndjN3hoRUhqUmtRaGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NjM4CWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjcKVEZPY0doY1NPdHZCMjUwWHhGMWVZaldwbmFxb1QwUjNBZFUvbmZERVNKZVlhYVJuZGlZNU9yTURoYkdKUWtXbmRKS1N5dThNNTZ2R2ptNmdzUG5GQlE9PQo=",
-      "url": "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.27/Fabrika360-Desktop-26.12.27-Setup.exe"
+      "url": "https://github.com/ilyasyesildevelop/fabrika360-updates/releases/download/desktop-v26.12.28/Fabrika360-Desktop-26.12.28-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMmhUaGxiU1gxdWdTMEVGTGJ4OUVCMmFoZWRvUDRQdmtxVHhBam9qbHQwd1NPRFI1bkM2ZHZRMHpPVXRNWjBwWkM4S2ViOHd6REVvTm5QZFp4YS9XUEdaaCt2ZUlaTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwMjcxCWZpbGU6RmFicmlrYSAzNjAgRGVza3RvcF8yNi4xMi4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MjYuMTIuMjgKc08yL2NvNStmMTZGMlNQdWlTSnJBdFpEdmNTUFNPZzVFNWdQdC90bkRIdlFiZEhORE1BbXJNbm9jaXQyWlkwMXBUSUEyUWRuQ3FPWjQxOHVkRFh3RGc9PQo="
     }
   }
 }
